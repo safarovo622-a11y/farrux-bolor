@@ -1,0 +1,224 @@
+body{
+    margin: 0;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.quyoshsistem{
+    position: relative;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.quyosh{
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/059/607/767/small_2x/bright-orange-sun-illustration-on-a-transparent-background-png.png) ;
+    background-size: 140px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    box-shadow:  0 0 30px #ff5500, 0 0 60px #ffca00;
+    z-index: 10;
+}
+.orbita{
+    position: absolute;
+    border-radius: 50%;
+    border: 1px dashed rgba(255, 255, 255, .15);
+}
+.planeta{
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.merkury{
+    width: 120px;
+    height: 120px;
+    animation: aylan 3s linear infinite;
+}
+.pmerkury{
+    width: 8px;
+    height: 8px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=da090940af7a01e29196d5eda6e42f0fbb3c827b-4578672-images-thumbs&n=13) ;
+    background-size: 9px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -4px;
+    animation: aylanma 3s linear infinite;
+}
+.venera{
+    width: 190px;
+    height: 190px;
+    animation: aylan 6s linear infinite ;
+}
+.pvenera{
+    width: 12px;
+    height: 12px;
+    background-image: url(https://png.pngtree.com/png-clipart/20241206/original/pngtree-venus-planet-image-isolated-on-white-background-png-image_17629755.png) ;
+    background-size: 12px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -6px;
+    animation: aylanma 3s linear infinite;
+}
+.yer{
+    width: 270px;
+    height: 270px;
+    animation: aylan 10s linear infinite ;
+}
+.pyer{
+    width: 12px;
+    height: 12px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=11b6b0c3fe82e4342ecfe99d822d7f7682908a05-8564680-images-thumbs&n=13) ;
+    background-size: 13px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -7.5px;
+    animation: aylanma 3s linear infinite;
+}
+.oyorbit{
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    border: 1px dashed rgba(255, 255, 255, .2) ;
+    animation: oyaylan 1.5s linear infinite;
+}
+.oy{
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/045/354/775/non_2x/lunar-radiance-clear-background-moon-free-png.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    top: 50%;
+    left: -2px;
+    transform: translateY(-50%);
+    animation: aylanma 3s linear infinite;
+}
+.yer{
+    width: 270px;
+    height: 270px;
+    animation: aylan 10s linear infinite ;
+}
+.pyer{
+    width: 12px;
+    height: 12px;
+    background-image: url(https://avatars.mds.yandex.net/i?id=11b6b0c3fe82e4342ecfe99d822d7f7682908a05-8564680-images-thumbs&n=13) ;
+    background-size: 13px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -7.5px;
+    animation: aylanma 3s linear infinite;
+}
+.mars{
+    width: 350px;
+    height: 350px;
+    animation: aylan 14s linear infinite;
+}
+.pmars{
+    width: 8px;
+    height: 8px;
+    background-image: url(https://media.abtakmedia.com/wp-content/uploads/2021/02/mars.jpg.webp) ;
+    background-size: 15px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -4px;
+    animation: aylanma 3s linear infinite;
+}
+.yupitr{
+    width: 430px;
+    height: 430px;
+    animation: aylan 18s linear infinite;
+}
+.pyupitr{
+    width: 30px;
+    height: 30px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/045/549/616/large_2x/jupiter-planet-transparent-background-free-png.png) ;
+    background-size: 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -15px;
+    animation: aylanma 3s linear infinite;
+}
+.saturn{
+    width: 510px;
+    height: 510px;
+    animation: aylan 23s linear infinite;
+}
+.psaturn{
+    width: 50px;
+    height: 50px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/039/630/632/non_2x/ai-generated-saturn-planet-isolated-on-transparent-background-free-png.png) ;
+    background-size: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -27px;
+    animation: aylanma 3s linear infinite;
+}
+.uran{
+    width: 590px;
+    height: 590px;
+    animation: aylan 27s linear infinite;
+}
+.puran{
+    width: 50px;
+    height: 50px;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/065/984/874/small_2x/uranus-planet-space-isolated-at-transparent-background-png.png) ;
+    background-size: 19px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -27px;
+    animation: aylanma 3s linear infinite;
+}
+.neptun{
+    width: 690px;
+    height: 690px;
+    animation: aylan 35s linear infinite;
+}
+.pneptun{
+    width: 50px;
+    height: 50px;
+    background-image: url(https://png.pngtree.com/png-vector/20231003/ourmid/pngtree-planet-neptune-sea-png-image_10058291.png) ;
+    background-size: 35px;
+    background-position: center;
+    background-repeat: no-repeat;
+    left: -27px;
+    animation: aylanma 3s linear infinite;
+}
+
+@keyframes aylan{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes oyaylan{
+    0%{
+       transform: translate(-50%, -50%)  rotate(0deg);
+    }
+    100%{
+       transform: translate(-50%, -50%)  rotate(360deg);
+    }
+}
+@keyframes aylanma{
+    0%{
+        transform: rotateY(0deg);
+    }
+    100%{
+        transform: rotateY(360deg);
+    }
+}
